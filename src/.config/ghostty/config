@@ -1,4 +1,4 @@
-font-family = VictorMono NF
+font-family = VictorMono Nerd Font
 theme = Gruvbox Light
 window-decoration = false
 command = /usr/bin/fish --login --interactive
