@@ -53,6 +53,9 @@ exec_always swayidle -w \
     #timeout 330 'swaylock -f -c 777777'
     #resume 'swaymsg "output * dpms on"'
 
+# Start from sway to allow OBS to capture the screen
+exec --no-startup-id /usr/lib/xdg-desktop-portal -r
+
 ####################################################
 # Windows
 
