@@ -19,7 +19,7 @@ set_hidpi_wayland()
     export MOZ_ENABLE_WAYLAND=1
     export MOZ_DISABLE_RDD_SANDBOX=1
     #export QT_WAYLAND_FORCE_DPI=140
-    export XDG_CURRENT_DESKTOP=Unity
+    export XDG_CURRENT_DESKTOP=sway
     export SDL_VIDEODRIVER=wayland
 
     export _JAVA_AWT_WM_NONREPARENTING=1
