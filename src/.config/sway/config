@@ -292,6 +292,7 @@ output "eDP-1" {
 #xwayland force scale 2
 exec xsettingsd
 exec xrdb -load ~/.Xresources
+bindsym $mod+Shift+grave exec ~/.bin/sway-toggle-resolution.sh
 
 input type:touchpad {
     dwt enabled
